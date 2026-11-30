@@ -42,7 +42,6 @@ export default function Home() {
         </div>
       </section>
 
-      {/* FEATURES */}
       <section className="container py-5">
         <h2 className="text-center fw-bold mb-2">Everything you need</h2>
         <p className="text-center text-muted mb-5">
@@ -61,7 +60,6 @@ export default function Home() {
         </div>
       </section>
 
-      {/* CALL TO ACTION */}
       <section className="bg-light text-center py-5">
         <div className="container">
           <h2 className="fw-bold">Ready to feel better?</h2>
