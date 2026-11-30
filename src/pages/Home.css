@@ -1,0 +1,30 @@
+.hero {
+  min-height: 60vh;
+  background: linear-gradient(135deg, var(--theme-dark), var(--theme));
+}
+
+.hero-text {
+  max-width: 600px;
+  opacity: 0.95;
+}
+
+.feature-card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.feature-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12) !important;
+}
+
+.feature-icon {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  background: var(--theme-light);
+  color: var(--theme);
+  font-size: 1.8rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
