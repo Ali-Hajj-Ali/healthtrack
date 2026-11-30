@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/healthtrack/static/css/main.ae00ade8.css",
+    "main.js": "/healthtrack/static/js/main.c8c0605d.js",
+    "index.html": "/healthtrack/index.html",
+    "main.ae00ade8.css.map": "/healthtrack/static/css/main.ae00ade8.css.map",
+    "main.c8c0605d.js.map": "/healthtrack/static/js/main.c8c0605d.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.ae00ade8.css",
+    "static/js/main.c8c0605d.js"
+  ]
+}
