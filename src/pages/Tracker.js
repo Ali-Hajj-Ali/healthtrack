@@ -6,7 +6,7 @@ import {
 import useLocalStorage from "../hooks/useLocalStorage";
 
 const GOAL = 2000;
-const dateKey = (d) => d.toLocaleDateString("en-CA"); // YYYY-MM-DD
+const dateKey = (d) => d.toLocaleDateString("en-CA"); 
 
 export default function Tracker() {
   const [entries, setEntries] = useLocalStorage("entries", []);
@@ -34,7 +34,6 @@ export default function Tracker() {
 
   const removeEntry = (id) => setEntries(entries.filter((e) => e.id !== id));
 
-  // Weekly chart data (last 7 days)
   const weekData = Array.from({ length: 7 }, (_, i) => {
     const d = new Date();
     d.setDate(d.getDate() - (6 - i));
@@ -53,7 +52,6 @@ export default function Tracker() {
     <div className="container py-5">
       <h1 className="fw-bold text-center mb-4">My Tracker</h1>
 
-      {/* Daily summary */}
       <div className="row g-4 mb-4">
         <div className="col-12 col-md-4">
           <div className="card border-0 shadow-sm p-4 text-center">
@@ -135,7 +133,6 @@ export default function Tracker() {
         </div>
       </div>
 
-      {/* Weekly chart */}
       <div className="card border-0 shadow-sm p-4 mt-4">
         <h5 className="fw-bold mb-3">Weekly overview</h5>
         <div style={{ width: "100%", height: 300 }}>
